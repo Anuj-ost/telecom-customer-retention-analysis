@@ -1,6 +1,6 @@
 # Telecom Customer Retention & Monthly Charge Exposure Analysis
 
-Live app: (link to be added after deployment)
+Live app: [https://telecom-churn-analysisss.streamlit.app/](https://telecom-churn-analysisss.streamlit.app/)
 
 This project identifies which telecom customers are most likely to leave, measures how much monthly billing is tied to churned accounts in Indian Rupees (₹), checks whether group differences are unlikely to be chance, and proposes one controlled pilot test. It ships as an upload-and-analyse Streamlit web app (`app/streamlit_app.py`), an offline 3-page Plotly dashboard (`dashboard/index.html`), SQLite queries, and a Jupyter notebook.  
 Read the one-page non-technical overview in [reports/executive_summary.md](reports/executive_summary.md) or the beginner guide in [reports/simple_explanation.md](reports/simple_explanation.md).

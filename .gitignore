@@ -1,0 +1,35 @@
+# Backup and temporary test environments
+backup_before_simplify/
+.venv/
+.venv_test/
+venv/
+env/
+
+# Python cache & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local SQLite database (regenerated locally)
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Private plan, prep notes, decisions, and scratch files
+telecom_customer_retention_project_plan_v2.md
+telecom_customer_retention_github_readme.md
+reports/interview_guide.md
+reports/decisions.md
+*.tmp
+scratch/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
